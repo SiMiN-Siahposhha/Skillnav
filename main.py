@@ -7,8 +7,8 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
 
-from . import db, desk, english
-from .questions import INTERESTS, QUESTIONS, TOPICS
+import db, desk, english
+from questions import INTERESTS, QUESTIONS, TOPICS
 
 BASE = Path(__file__).resolve().parent
 app = FastAPI(title="SkillNav MVP", version="1.0.0")
